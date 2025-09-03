@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(100, 10, 10);
+    color: white;
+    text-align: center;
+    font-size: 32px;
+}
+
+nav a{
+    margin-right: 32px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    background-color: rgb(221, 91, 91);
+    padding: 4x 4px;
+    border-radius: 9px;
+}
+
+img{
+    width: 360px;
+    height: 500px;
+    border-radius: 32px;
+}
